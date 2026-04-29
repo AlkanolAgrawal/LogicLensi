@@ -137,7 +137,7 @@ User question
 ### 1. Clone
 
 ```bash
-git clone https://github.com/anishek1/Logic-Lens.git
+git clone https://github.com/AlkanolAgrawal/LogicLensi.git
 cd Logic-Lens
 ```
 
